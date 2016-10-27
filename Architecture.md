@@ -1,0 +1,1 @@
+![架构图](https://github.com/guo1232/rjgc/blob/master/%E6%9E%B6%E6%9E%84%E5%9B%BE.png)
