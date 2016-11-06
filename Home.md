@@ -22,11 +22,17 @@ Welcome to the rjgc wiki!
 [sprint planning2 ](https://github.com/guo1232/rjgc/wiki/sprint-planning2)<br>
 [sprint planning3 ](https://github.com/guo1232/rjgc/wiki/sprint-planning3)<br>
 
+
 ***
 ### Scrunms Meeting<br>
 [Scrunms Meeting1](https://github.com/guo1232/rjgc/wiki/scrum-meeting1)<br>
 [Scrunms Meeting2](https://github.com/guo1232/rjgc/wiki/scrum-meeting2)<br>
 [Scrunms Meeting3](https://github.com/guo1232/rjgc/wiki/scrum-meeting3)<br>
+[scrum meeting4(10.8)](https://github.com/guo1232/rjgc/wiki/scrum-meeting4(10.8))<br>
+[scrum meeting5(10.13)](https://github.com/guo1232/rjgc/wiki/scrum-meeting5(10.13))<br>
+[scrum meeting6(10.20)](https://github.com/guo1232/rjgc/wiki/scrum-meeting6(10.20))<br>
+[scrum meeting7(10.27)](https://github.com/guo1232/rjgc/wiki/scrum-meeting7(10.27))<br>
+[scrum meeting8(11.3)](https://github.com/guo1232/rjgc/wiki/scrum-meeting8(11.3))<br>
 
 ***
 ### Demo<br>
