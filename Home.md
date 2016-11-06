@@ -18,7 +18,9 @@ Welcome to the rjgc wiki!
 ***
 
 ### Sprint Planning<br>
-[Sprint Planning](https://github.com/guo1232/rjgc/wiki/sprint-planning)
+[ sprint planning1](https://github.com/guo1232/rjgc/wiki/sprint-planning1)<br>
+[sprint planning2 ](https://github.com/guo1232/rjgc/wiki/sprint-planning2)<br>
+[sprint planning3 ](https://github.com/guo1232/rjgc/wiki/sprint-planning3)<br>
 
 ***
 ### Scrunms Meeting<br>
