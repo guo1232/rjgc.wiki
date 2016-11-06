@@ -36,7 +36,14 @@ Welcome to the rjgc wiki!
 
 ***
 ### Demo<br>
-[demo](https://github.com/guo1232/rjgc/wiki/demo)
+[demo](https://github.com/guo1232/rjgc/wiki/demo)<br>
+
+
+***
+
+### 用户手册<br>
+[用户手册](https://github.com/guo1232/rjgc/wiki/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
+
 
 
 
