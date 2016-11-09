@@ -6,3 +6,6 @@
 [服务端](http://pan.baidu.com/s/1dFG8Vjr)
 <br>
 [客户端](http://pan.baidu.com/s/1geSzUKF)
+<br>
+<br>
+[远程聊天文件传输](http://pan.baidu.com/s/1kVBExkN)
